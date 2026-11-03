@@ -1,0 +1,5 @@
+Scenario,Annual Growth,Current Price (Lakhs),Future Value (Lakhs),Expected Gain (Lakhs)
+Conservative (5%),5%,100,127.63,27.63
+Moderate (6%),6%,100,133.82,33.82
+Optimistic (7%),7%,100,140.26,40.26
+High Growth (8%),8%,100,146.93,46.93
